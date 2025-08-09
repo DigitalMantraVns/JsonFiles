@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "home",
+    "parentSlug": "-",
+    "postTitle": "Home",
+    "posturl": "https://digitalmantravns.blogspot.com/",
+    "mainTitle": "DigitalMantra"
+  },
+  {
+    "slug": "colorTheory",
+    "parentSlug": "Home",
+    "postTitle": "Color Theory",
+    "posturl": "https://digitalmantravns.blogspot.com/p/colour-theory-course.html",
+    "mainTitle": "कलर थ्योरी कोर्स | रंगों का प्रभावशाली उपयोग सीखें"
+  },
+  {
+    "slug": "colorTheoryPost1",
+    "parentSlug": "Color-Theory",
+    "postTitle": "Chapter 1",
+    "posturl": "https://digitalmantravns.blogspot.com/2025/08/testing-for-coding.html",
+    "mainTitle": "कलर थ्योरी: डिज़ाइन में रंगों का जादू"
+  }
+]
